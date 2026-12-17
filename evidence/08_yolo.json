@@ -1,0 +1,26 @@
+{
+  "dataset": "synthetic geometric shapes",
+  "split": {
+    "train": 160,
+    "val": 40,
+    "test": 40
+  },
+  "architecture": "YOLOv8n from scratch",
+  "epochs": 25,
+  "imgsz": 96,
+  "device": "CPU",
+  "test_map50": 0.916216334892537,
+  "test_map50_95": 0.8052086510588783,
+  "test_precision": 0.8939312790907643,
+  "test_recall": 0.8165531243448794,
+  "predictions_first_6": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "quick": false,
+  "weights_location": "outputs/runs/yolo_shapes/weights/best.pt (generated, not distributed)"
+}

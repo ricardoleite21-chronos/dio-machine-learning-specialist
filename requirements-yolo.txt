@@ -1,0 +1,5 @@
+# Install torch/torchvision CPU and ultralytics --no-deps separately.
+ultralytics-thop==2.2.6
+psutil>=5.9,<9
+requests>=2.32,<3
+polars>=1.0,<3

@@ -1,0 +1,4 @@
+# Validated on Linux x86_64 / Python 3.12.
+tensorflow-cpu==2.20.0
+keras==3.16.0
+# Install PyTorch CPU separately; see README.

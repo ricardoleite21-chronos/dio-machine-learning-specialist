@@ -1,0 +1,10 @@
+{
+  "gTTS": {
+    "status": "EXECUTED",
+    "file": "assistant-sample.mp3"
+  },
+  "SpeechRecognition_google": {
+    "status": "EXECUTED",
+    "transcript": "Como avaliar um modelo de aprendizado de máquina"
+  }
+}

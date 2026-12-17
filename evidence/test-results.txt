@@ -1,0 +1,44 @@
+Command: python -m unittest discover -s tests -v
+Environment: Linux x86_64 / Python 3.12.16
+
+test_pages (test_lab.App.test_pages) ... ok
+test_all_intents (test_lab.Assistant.test_all_intents) ... ok
+test_blank (test_lab.Assistant.test_blank) ... ok
+test_holdout_distinct (test_lab.Assistant.test_holdout_distinct) ... ok
+test_limit (test_lab.Assistant.test_limit) ... ok
+test_ood (test_lab.Assistant.test_ood) ... ok
+test_recognize (test_lab.Assistant.test_recognize) ... ok
+test_wav (test_lab.Assistant.test_wav) ... ok
+test_all_modules (test_lab.Evidence.test_all_modules) ... ok
+test_certificate (test_lab.Evidence.test_certificate) ... ok
+test_confusion_sum (test_lab.Evidence.test_confusion_sum) ... ok
+test_frameworks_runs (test_lab.Evidence.test_frameworks_runs) ... ok
+test_retrieval (test_lab.Evidence.test_retrieval) ... ok
+test_segmentation (test_lab.Evidence.test_segmentation) ... ok
+test_synthetic_disclosed (test_lab.Evidence.test_synthetic_disclosed) ... ok
+test_three_engines_agree (test_lab.Evidence.test_three_engines_agree) ... ok
+test_transfer_runs (test_lab.Evidence.test_transfer_runs) ... ok
+test_unknown_evidence (test_lab.Evidence.test_unknown_evidence) ... ok
+test_voice_evidence (test_lab.Evidence.test_voice_evidence) ... ok
+test_yolo_real_training (test_lab.Evidence.test_yolo_real_training) ... ok
+test_classes (test_lab.Splits.test_classes) ... ok
+test_digits_dimensions (test_lab.Splits.test_digits_dimensions) ... ok
+test_digits_range (test_lab.Splits.test_digits_range) ... ok
+test_digits_reproducible (test_lab.Splits.test_digits_reproducible) ... ok
+test_ga_small (test_lab.Splits.test_ga_small) ... ok
+test_programming_export (test_lab.Splits.test_programming_export) ... ok
+test_q_learning (test_lab.Splits.test_q_learning) ... ok
+test_q_path (test_lab.Splits.test_q_path) ... ok
+test_regression_shapes (test_lab.Splits.test_regression_shapes) ... ok
+test_avatar_deterministic (test_lab.Vision.test_avatar_deterministic) ... ok
+test_avatar_distinct (test_lab.Vision.test_avatar_distinct) ... ok
+test_embedding (test_lab.Vision.test_embedding) ... ok
+test_tracking (test_lab.Vision.test_tracking) ... ok
+test_yolo_annotations (test_lab.Vision.test_yolo_annotations) ... ok
+test_yolo_dataset_counts (test_lab.Vision.test_yolo_dataset_counts) ... ok
+----------------------------------------------------------------------
+Ran 35 tests in 2.276s
+
+OK
+
+Ruff lint and format checks: PASSED.

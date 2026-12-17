@@ -1,0 +1,251 @@
+{
+  "avatar_matching": {
+    "data": "fictional cartoon avatars; no real biometrics",
+    "gallery": 32,
+    "probe_count": 20,
+    "closed_set_accuracy": 1.0,
+    "mean_cosine_distance": 0.024522926658391953,
+    "limitation": "closed-set toy; no unknown-person rejection or deployment"
+  },
+  "recommendation": {
+    "dataset": "sklearn digits",
+    "gallery_count": 1437,
+    "queries": 360,
+    "k": 5,
+    "precision_at_5": 0.9633333333333334,
+    "hit_rate_at_5": 0.9888888888888889
+  },
+  "tracking": {
+    "frames": 12,
+    "tracks": {
+      "0": [
+        [
+          15.0,
+          24.0
+        ],
+        [
+          19.0,
+          24.0
+        ],
+        [
+          23.0,
+          24.0
+        ],
+        [
+          27.0,
+          24.0
+        ],
+        [
+          31.0,
+          24.0
+        ],
+        [
+          35.0,
+          24.0
+        ],
+        [
+          39.0,
+          24.0
+        ],
+        [
+          43.0,
+          24.0
+        ],
+        [
+          47.0,
+          24.0
+        ],
+        [
+          51.0,
+          24.0
+        ],
+        [
+          55.0,
+          24.0
+        ],
+        [
+          59.0,
+          24.0
+        ]
+      ],
+      "1": [
+        [
+          108.0,
+          70.0
+        ],
+        [
+          105.0,
+          70.0
+        ],
+        [
+          102.0,
+          70.0
+        ],
+        [
+          99.0,
+          70.0
+        ],
+        [
+          96.0,
+          70.0
+        ],
+        [
+          93.0,
+          70.0
+        ],
+        [
+          90.0,
+          70.0
+        ],
+        [
+          87.0,
+          70.0
+        ],
+        [
+          84.0,
+          70.0
+        ],
+        [
+          81.0,
+          70.0
+        ],
+        [
+          78.0,
+          70.0
+        ],
+        [
+          75.0,
+          70.0
+        ]
+      ]
+    },
+    "stereo_depth_example_m": 2.0,
+    "stereo_note": "analytical Z=fB/d example, not calibrated sensor measurement"
+  },
+  "virtual_assistant": {
+    "test_count": 12,
+    "accuracy_with_abstention": 1.0,
+    "examples": [
+      {
+        "expected": "metricas",
+        "query": "qual a métrica de avaliação",
+        "intent": "metricas",
+        "confidence": 0.7165336449730756,
+        "answer": "Avalie no conjunto de teste: acurácia, precisão, recall e F1 descrevem aspectos diferentes. Consulte o módulo 4."
+      },
+      {
+        "expected": "metricas",
+        "query": "explique a matriz de confusão",
+        "intent": "metricas",
+        "confidence": 0.842770970291087,
+        "answer": "Avalie no conjunto de teste: acurácia, precisão, recall e F1 descrevem aspectos diferentes. Consulte o módulo 4."
+      },
+      {
+        "expected": "metricas",
+        "query": "precisão e recall",
+        "intent": "metricas",
+        "confidence": 0.7165336449730756,
+        "answer": "Avalie no conjunto de teste: acurácia, precisão, recall e F1 descrevem aspectos diferentes. Consulte o módulo 4."
+      },
+      {
+        "expected": "treino",
+        "query": "como é o treino de uma cnn",
+        "intent": "treino",
+        "confidence": 0.759123220359167,
+        "answer": "Separe treino, validação e teste; ajuste hiperparâmetros sem usar o teste. Consulte os módulos 3, 5 e 6."
+      },
+      {
+        "expected": "treino",
+        "query": "quero treinar um modelo",
+        "intent": "treino",
+        "confidence": 0.7087430016622535,
+        "answer": "Separe treino, validação e teste; ajuste hiperparâmetros sem usar o teste. Consulte os módulos 3, 5 e 6."
+      },
+      {
+        "expected": "treino",
+        "query": "como fazer transfer learning",
+        "intent": "treino",
+        "confidence": 0.6630798547182724,
+        "answer": "Separe treino, validação e teste; ajuste hiperparâmetros sem usar o teste. Consulte os módulos 3, 5 e 6."
+      },
+      {
+        "expected": "dados",
+        "query": "como limpar os dados",
+        "intent": "dados",
+        "confidence": 0.8735423312868804,
+        "answer": "Confira tipos, ausências, origem e duplicatas. Divida os dados antes de ajustar transformações. Consulte o módulo 2."
+      },
+      {
+        "expected": "dados",
+        "query": "separar o dataset de treino e teste",
+        "intent": "dados",
+        "confidence": 0.8146706219988259,
+        "answer": "Confira tipos, ausências, origem e duplicatas. Divida os dados antes de ajustar transformações. Consulte o módulo 2."
+      },
+      {
+        "expected": "dados",
+        "query": "preparar uma base de dados",
+        "intent": "dados",
+        "confidence": 0.8451464852519037,
+        "answer": "Confira tipos, ausências, origem e duplicatas. Divida os dados antes de ajustar transformações. Consulte o módulo 2."
+      },
+      {
+        "expected": "visao",
+        "query": "detectar objetos com yolo",
+        "intent": "visao",
+        "confidence": 0.8583483269357189,
+        "answer": "Use imagens anotadas, divisão independente e métricas adequadas. Consulte os módulos 7 e 8."
+      },
+      {
+        "expected": "visao",
+        "query": "segmentar imagens",
+        "intent": "visao",
+        "confidence": 0.831425332784854,
+        "answer": "Use imagens anotadas, divisão independente e métricas adequadas. Consulte os módulos 7 e 8."
+      },
+      {
+        "expected": "visao",
+        "query": "o que é visão computacional",
+        "intent": "visao",
+        "confidence": 0.7785424081421121,
+        "answer": "Use imagens anotadas, divisão independente e métricas adequadas. Consulte os módulos 7 e 8."
+      }
+    ],
+    "unknown_example": {
+      "intent": "desconhecido",
+      "confidence": 0.2916446503973294,
+      "answer": "Não identifiquei a intenção. Pergunte sobre dados, treino, métricas ou visão."
+    },
+    "offline_audio_ingestion": {
+      "sample_rate": 16000,
+      "bytes": 32000
+    },
+    "voice_note": "WAV parser tested with synthetic tone; external voice recognition and gTTS optional, separately recorded"
+  },
+  "yolo": {
+    "dataset": "synthetic geometric shapes",
+    "split": {
+      "train": 160,
+      "val": 40,
+      "test": 40
+    },
+    "architecture": "YOLOv8n from scratch",
+    "epochs": 25,
+    "imgsz": 96,
+    "device": "CPU",
+    "test_map50": 0.916216334892537,
+    "test_map50_95": 0.8052086510588783,
+    "test_precision": 0.8939312790907643,
+    "test_recall": 0.8165531243448794,
+    "predictions_first_6": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "quick": false,
+    "weights_location": "outputs/runs/yolo_shapes/weights/best.pt (generated, not distributed)"
+  }
+}

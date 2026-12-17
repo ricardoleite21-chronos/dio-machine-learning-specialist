@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "metrics": {
+    "keras_test_accuracy": 0.9666666666666667,
+    "torch_test_accuracy": 0.9666666666666667,
+    "parity_transfer_accuracy": 0.9111111111111111,
+    "segmentation_iou": 0.9879467996674979
+  }
+}

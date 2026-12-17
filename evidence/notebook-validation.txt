@@ -1,0 +1,4 @@
+Notebook validation via IPython InteractiveShell (in-process, local).
+All nine code cells executed, with outputs captured; nbformat validation passed.
+The sandbox did not permit starting a standard Jupyter TCP kernel.
+The Colab hosted service was not used.

@@ -1,0 +1,13 @@
+{
+  "opencv": "4.12.0",
+  "data": "synthetic shapes and sklearn digits",
+  "noise_mse": 350.88311767578125,
+  "filtered_mse": 257.3778076171875,
+  "otsu_iou": 0.9967355821545157,
+  "pca": {
+    "input_features": 64,
+    "components": 16,
+    "explained_variance": 0.8493524624712161,
+    "heldout_mse": 0.011374205627756886
+  }
+}
